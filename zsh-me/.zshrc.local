@@ -10,6 +10,8 @@ alias sync-anime='sh ~/Scripts/sync.sh'
 alias download-anime='sh ~/Scripts/download.sh'
 alias test-hdmi='sh ~/Scripts/test.sh'
 
+export ANDROID_HOME="$HOME/Android/Sdk"
+export PATH="$PATH:$ANDROID_HOME/emulator:$ANDROID_HOME/platform-tools"
 
 # For hey, a linux support
 hey() { sh ~/Scripts/gemini-chat.sh "$@"; }
