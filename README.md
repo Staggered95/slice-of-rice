@@ -120,6 +120,7 @@ The core of this setup is a powerful, script-based **theming engine** that dynam
 ### ⚠️ Prerequisites
 
 These dotfiles assume you are applying them to a functional, bootable Arch Linux base system. Before running the installation script, ensure your system has the core essential packages installed, such as:
+
 - `base`, `base-devel`, `linux`, `linux-firmware`
 - `sudo`, `networkmanager`
 - A bootloader (e.g., `grub`, `efibootmgr`, `os-prober`)
