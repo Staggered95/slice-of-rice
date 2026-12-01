@@ -1,2 +1,4 @@
 assets/** linguist-vendored
 p10k/** linguist-vendored
+spicetify/** linguist-vendored
+vscodium/.vscode-oss/extensions/** linguist-vendored
