@@ -15,3 +15,17 @@ foliate
 gimp
 cmatrix
 figlet
+lolcat
+telegram-desktop
+vivaldi
+android-tools
+ncdu
+zip
+tree
+htop
+libreoffice-fresh
+kde-connect
+github-cli
+libvirt
+virt-manager
+tlp-rdw

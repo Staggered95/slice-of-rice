@@ -2,3 +2,5 @@ mpvpaper
 spotify
 vscodium-bin
 neofetch
+kotofetch
+

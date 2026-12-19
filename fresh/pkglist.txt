@@ -3,7 +3,7 @@ xdg-desktop-portal-hyprland
 hyprsunset
 rsync
 hyprlock
-swww
+awww
 hyprpicker
 waybar
 neovim
@@ -62,3 +62,14 @@ ttf-dejavu
 evince
 wf-recorder
 tlp
+gnome-keyring
+xdg-user-dirs
+gvfs
+gvfs-mtp
+gvfs-smb
+thunar-volman
+tumbler
+ffmpegthumbnailer
+udiskie
+ntfs-3g
+smbclient
