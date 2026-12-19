@@ -104,7 +104,7 @@ mkdir -p "$HOME/.config"
 
 STOW_FOLDERS=(
   "hypr" "kitty" "waybar" "wofi" "dunst" "cava"
-  "nvim" "Thunar" "neofetch" "spicetify" "vivid" "xfce4" "zsh-me"
+  "nvim" "Thunar" "neofetch" "spicetify" "vivid" "xfce4"
   "zsh" "vscodium" "Scripts" "anime-organizer" "systemd" "p10k"
 )
 
@@ -116,9 +116,9 @@ for folder in "${STOW_FOLDERS[@]}"; do
 
     TARGET_DIR="$HOME/.config/$folder"
     if [ "$folder" == "Scripts" ]; then TARGET_DIR="$HOME/Scripts"; fi
-    if [ "$folder" == "zsh" ] || [ "$folder" == "zsh-me" ] || [ "$folder" == "p10k" ]; then TARGET_DIR="$HOME"; fi
+    if [ "$folder" == "zsh" ] || [ "$folder" == "p10k" ]; then TARGET_DIR="$HOME"; fi
 
-    if [ -d "$TARGET_DIR" ] && [ ! -L "$TARGET_DIR" ]; then
+    if [ -d "$TARGET_DIR" ] && [ ! -L "$TARGET_DIR" ] && [ "$TARGET_DIR" != "$HOME" ]; then
       warn "Existing config found for $folder. Backing up..."
       mkdir -p "$BACKUP_DIR"
       mv "$TARGET_DIR" "$BACKUP_DIR/${folder}_bak"
